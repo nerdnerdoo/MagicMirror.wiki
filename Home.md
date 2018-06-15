@@ -1,0 +1,39 @@
+# 자료 조사
+
+## Display / Monitor
+
+* 24인치 모니터: 대략 22"x13" 크기
+* [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
+
+## Mirror (Film / Acrylic / Glass)
+
+### Film
+
+* [하프미러25](http://www.any-mall.co.kr/shop/shopdetail.html?branduid=111053&NaPm=ct%3Dijxz0abr%7Cci%3Dcheckout%7Ctr%3Dco%7Ctrx%3D%7Chk%3Da693fe3a0d4047c74cdf96b79d9b507b6e6cee22): 1524mm x 1M, 투과율 18%, 반사율 53%, 18,000원
+
+### Acrylic
+
+* [Amazon](https://www.amazon.com/12-Acrylic-See-Through-Mirror/dp/B01CZ35YJ6/ref=sr_1_4?s=home-garden&ie=UTF8&qid=1528961798&sr=1-4&keywords=two%2Bway%2Bmirror%2Bacrylic&th=1)
+  * 24"x36" (409x914mm) $89.99
+
+### Glass
+
+* [ATO 스토어](http://atostore.com/product/list.html?cate_no=27): 국내 비전도성 글라스
+  * A3 (11.6"x16.5" 297x420mm) 9만원
+* [Two Way Mirrors](https://www.twowaymirrors.com/smart-mirror/)
+  * 14"x18" (356x457mm) $69.95
+  * 16"x20" (406x508mm) $99.95
+  * 18"x24" (457x610mm) $139.95
+  * 20"x24" (508x610mm) $169.95
+  * 20"x30" (508x762mm) $199.95
+
+## Frame
+
+* TODO
+
+## DIY References
+
+* [매직미러 포럼](https://forum.magicmirror.builders/category/12/show-your-mirror)
+* [스마트폰+하프미러](http://mazdah.tistory.com/742): 탁상용 작은 사이즈...  
+* [음성처리](http://blog.embian.com/120): 미러필름+유리
+* [프레임까지 자작](https://imgur.com/gallery/nFek8)
