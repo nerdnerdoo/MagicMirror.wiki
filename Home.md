@@ -48,7 +48,15 @@
 
 ## Frame
 
+### 직접 제작 (목공)
+
 * TODO
+
+### IKEA
+
+* [RIBBA](https://www.ikea.com/kr/ko/catalog/products/50301618/#/40378458)
+  * 40x50x4cm
+
 
 ## DIY References
 
