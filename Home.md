@@ -18,8 +18,11 @@
 
 ### Glass
 
-* [ATO 스토어](http://atostore.com/product/list.html?cate_no=27): 국내 비전도성 글라스
-  * A3 (11.6"x16.5" 297x420mm) 9만원
+* [ATO 스토어](http://atostore.com/product/list.html?cate_no=27): 국내 비전도성 글라스, 반사율/투과율 선택 가능(50:50, 65:35, 75:25)
+  * A3 (11.7"x16.5" / 297x420mm) 9만원
+  * A4 (8.3"x11.7" / 210x297mm) 5만원
+  * 850x1600mm 40만원
+
 * [Two Way Mirrors](https://www.twowaymirrors.com/smart-mirror/)
   * 14"x18" (356x457mm) $69.95
   * 16"x20" (406x508mm) $99.95
