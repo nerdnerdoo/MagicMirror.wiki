@@ -1,8 +1,15 @@
+# 목적 / 목표
+
+집에 거울이 필요한데, 이왕이면 스마트한 기능이 있는 거울로 하고 싶다. 거울이 필요 없는데 굳이 만들 필요는 없음 :)
+
 # 자료 조사
+
+각자 개인의 환경/인테리어에 맞게 거울 크기와 용도(추가할 기능들..)를 정하고 자료 조사.
 
 ## Display / Monitor
 
 * 24인치 모니터: 대략 22"x13" 크기
+* 태블릿
 * [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
 
 ## Mirror (Film / Acrylic / Glass)
@@ -33,6 +40,11 @@
   * 18"x24" (457x610mm) $139.95
   * 20"x24" (508x610mm) $169.95
   * 20"x30" (508x762mm) $199.95
+
+* [Amazon](https://www.amazon.com/Two-Way-Glass-Mirror-Surveillance/dp/B07173L96J/ref=pd_sbs_201_4?_encoding=UTF8&pd_rd_i=B0732S9XB9&pd_rd_r=4MTXGR6NTP804DEMQZZB&pd_rd_w=01coT&pd_rd_wg=3bhTn&refRID=4MTXGR6NTP804DEMQZZB&th=1)
+  * 12"x12" (305x305mm) $69.99
+  * 12"x24" (305x610mm) $89.99
+  * 18"x24" (457x610mm) $129.99
 
 ## Frame
 
