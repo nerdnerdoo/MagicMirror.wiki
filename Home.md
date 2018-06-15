@@ -14,7 +14,11 @@
 ### Acrylic
 
 * [Amazon](https://www.amazon.com/12-Acrylic-See-Through-Mirror/dp/B01CZ35YJ6/ref=sr_1_4?s=home-garden&ie=UTF8&qid=1528961798&sr=1-4&keywords=two%2Bway%2Bmirror%2Bacrylic&th=1)
-  * 24"x36" (409x914mm) $89.99
+  * 12"x12" (305x305mm) $22.99
+  * 12"x24" (305x610mm) $36.99
+  * 18"x24" (457x610mm) $49.99
+  * 24"x24" (610x610mm) $69.99
+  * 24"x36" (610x914mm) $89.99
 
 ### Glass
 
