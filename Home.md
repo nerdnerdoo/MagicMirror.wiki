@@ -27,6 +27,9 @@
   * 24"x24" (610x610mm) $69.99
   * 24"x36" (610x914mm) $89.99
 
+* [최가](http://www.choika.com/product/prodList.asp?pctg=01&ctg2=20150&ctg3=30595): 아크릴인 것 같음.
+  * 900x1800mm 10만원(1mm, 2mm), 11만7천원(3mm)
+
 ### Glass
 
 * [ATO 스토어](http://atostore.com/product/list.html?cate_no=27): 국내 비전도성 글라스, 반사율/투과율 선택 가능(50:50, 65:35, 75:25)
@@ -45,9 +48,6 @@
   * 12"x12" (305x305mm) $69.99
   * 12"x24" (305x610mm) $89.99
   * 18"x24" (457x610mm) $129.99
-
-* [최가](http://www.choika.com/product/prodList.asp?pctg=01&ctg2=20150&ctg3=30595): 아크릴인 것 같음.
-  * 900x1800mm 10만원(1mm, 2mm), 11만7천원(3mm)
 
 ## Frame
 
