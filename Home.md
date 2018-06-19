@@ -12,7 +12,9 @@
 * 22" 4:3 모니터 : 대략 470x300mm
 * 태블릿
 * [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
-* Rotate display 90 degree  : /boot/config.txt display_rotate=1
+* [Raspberry Pi rotate display 90 degree](https://linux.tips/tutorials/raspberry-pi-how-to-rotate-monitor-screen-90-or-270-degrees)
+  * Append `display_rotate=1` to `/boot/config.txt` (0=no-rotation, 1=90, 2=180, 3=270, 0x10000=h-flip, 0x20000=v-flip)
+  * Append `gpu_mem=128` to `/boot/config.txt`
 
 ## Mirror (Film / Acrylic / Glass)
 
