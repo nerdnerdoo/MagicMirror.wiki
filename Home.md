@@ -70,9 +70,9 @@
 
 ### IKEA
 
-* [RIBBA](https://www.ikea.com/kr/ko/catalog/products/50301618/#/40378458)
-  * 40x50x4cm
-
+* [RIBBA](https://www.ikea.com/kr/ko/catalog/products/50301618/#/40378458) - 재질: 섬유판, 포일
+  * 21x30x4cm, 30x40x4cm, 40x50x4cm, 50x23x4cm, 50x70x4cm, 61x91x4cm
+  * [국내 배송대행 61cmx91cm](http://pickkea.com/goods/goods_view.php?goodsNo=1000005761) - 배송비 포함 3만원 이하
 
 ## DIY References
 
