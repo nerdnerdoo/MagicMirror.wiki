@@ -51,7 +51,16 @@
 
 * [미라클글라스](http://www.xn--bj0bw3pba307bd2jdsv.com/sub.hub?id=sub3_10)
   * 1500x360mm 수량 3개로 견적 요청: 약 60만원으로 답변 받음
+*[에이옵트로닉스](http://www.atodisplay.com)
+  * 800 x 1,000 mm(비강화)
+  * 6T 제품: 140,000원/EA
+  * 4T 제품: 162,000원/EA
+  * 부가세 및 운임별도가
 
+## 모니터
+  * 22" 4:3 모니터 (470x300)
+    Rotate display 90 degree  : /boot/config.txt display_rotate=1
+  
 ## Frame
 
 ### 직접 제작 (목공)
