@@ -31,13 +31,19 @@
 
 * [최가](http://www.choika.com/product/prodList.asp?pctg=01&ctg2=20150&ctg3=30595): 아크릴인 것 같음.
   * 900x1800mm 10만원(1mm, 2mm), 11만7천원(3mm)
+  * 반사율/투과율 [문의중](http://www.choika.com/customer/estimate.asp)
 
 ### Glass
 
-* [ATO 스토어](http://atostore.com/product/list.html?cate_no=27): 국내 비전도성 글라스, 반사율/투과율 선택 가능(50:50, 65:35, 75:25)
-  * A3 (11.7"x16.5" / 297x420mm) 9만원
-  * A4 (8.3"x11.7" / 210x297mm) 5만원
-  * 850x1600mm 40만원
+* [에이티옵트로닉스](http://www.atodisplay.com): 국내 업체
+  * 800 x 1,000 mm(비강화)
+  * 6T 제품: 140,000원/EA
+  * 4T 제품: 162,000원/EA
+  * 부가세 및 운임별도가
+  * [스토어](http://atostore.com/product/list.html?cate_no=27): 비전도성 글라스, 반사율/투과율 선택 가능(50:50, 65:35, 75:25)
+    * A3 (11.7"x16.5" / 297x420mm) 9만원
+    * A4 (8.3"x11.7" / 210x297mm) 5만원
+    * 850x1600mm 40만원
 
 * [Two Way Mirrors](https://www.twowaymirrors.com/smart-mirror/)
   * 14"x18" (356x457mm) $69.95
@@ -53,11 +59,6 @@
 
 * [미라클글라스](http://www.xn--bj0bw3pba307bd2jdsv.com/sub.hub?id=sub3_10)
   * 1500x360mm 수량 3개로 견적 요청: 약 60만원으로 답변 받음
-*[에이옵트로닉스](http://www.atodisplay.com)
-  * 800 x 1,000 mm(비강화)
-  * 6T 제품: 140,000원/EA
-  * 4T 제품: 162,000원/EA
-  * 부가세 및 운임별도가
   
 ## Frame
 
