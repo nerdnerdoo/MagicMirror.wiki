@@ -46,6 +46,9 @@
   * 12"x24" (305x610mm) $89.99
   * 18"x24" (457x610mm) $129.99
 
+* [최가](http://www.choika.com/product/prodList.asp?pctg=01&ctg2=20150&ctg3=30595): 아크릴인 것 같음.
+  * 900x1800mm 10만원(1mm, 2mm), 11만7천원(3mm)
+
 ## Frame
 
 ### 직접 제작 (목공)
