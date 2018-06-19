@@ -9,8 +9,10 @@
 ## Display / Monitor
 
 * 24인치 모니터: 대략 22"x13" 크기
+* 22" 4:3 모니터 : 대략 470x300mm
 * 태블릿
 * [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
+* Rotate display 90 degree  : /boot/config.txt display_rotate=1
 
 ## Mirror (Film / Acrylic / Glass)
 
@@ -56,10 +58,6 @@
   * 6T 제품: 140,000원/EA
   * 4T 제품: 162,000원/EA
   * 부가세 및 운임별도가
-
-## 모니터
-  * 22" 4:3 모니터 (470x300)
-    Rotate display 90 degree  : /boot/config.txt display_rotate=1
   
 ## Frame
 
