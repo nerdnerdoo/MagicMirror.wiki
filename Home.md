@@ -8,8 +8,8 @@
 
 ## Display / Monitor
 
-* 24인치 모니터: 대략 22"x13" 크기
-* 22" 4:3 모니터 : 대략 470x300mm
+* 24" 4:3 모니터: 대략 22"x13" (558x330mm)
+* 22" 4:3 모니터: 대략 470x300mm
 * 태블릿
 * [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
 * [Raspberry Pi rotate display 90 degree](https://linux.tips/tutorials/raspberry-pi-how-to-rotate-monitor-screen-90-or-270-degrees)
@@ -33,7 +33,7 @@
 
 * [최가](http://www.choika.com/product/prodList.asp?pctg=01&ctg2=20150&ctg3=30595): 아크릴인 것 같음.
   * 900x1800mm 10만원(1mm, 2mm), 11만7천원(3mm)
-  * 반사율/투과율 [문의중](http://www.choika.com/customer/estimate.asp)
+  * 반사율/투과율 문의 결과: "50% 정도라 생각하시면 됩니다!" 라고 답변 받음.
 
 ### Glass
 
