@@ -83,3 +83,5 @@
 * [스마트폰+하프미러](http://mazdah.tistory.com/742): 탁상용 작은 사이즈...  
 * [음성처리](http://blog.embian.com/120): 미러필름+유리
 * [프레임까지 자작](https://imgur.com/gallery/nFek8)
+* [원목거울 샘플들](http://www.moongori.com/goods/small_section?code=001100130003)
+* [전신거울 뒷판 보강 참고](http://www.moongori.com/goods/view?no=247476)
