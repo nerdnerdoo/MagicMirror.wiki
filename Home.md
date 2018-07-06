@@ -70,7 +70,7 @@
 * [문고리닷컴](http://www.moongori.com/goods/small_section?code=000900020001) - 재단 서비스
   * 스프러스 집성목 30x450mm 두께 12mm로 재단 견적시 약 3천원 정도 나옴.
   * [각재](http://www.moongori.com/goods/view?no=809305)
-
+* fame design file : https://github.com/heuisam/magic_mirror.git
 ### IKEA
 
 * [RIBBA](https://www.ikea.com/kr/ko/catalog/products/50301618/#/40378458) - 재질: 섬유판, 포일
