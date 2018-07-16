@@ -11,6 +11,8 @@ __EOF__
 
 
 ## Setup packages on device
+
+### Font
 * How do I use Emoji font?
 
 ```bash
