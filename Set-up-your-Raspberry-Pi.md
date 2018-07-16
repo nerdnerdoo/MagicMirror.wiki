@@ -13,6 +13,10 @@ __EOF__
 ## Setup packages on device
 
 ### Font
+* Korean
+```bash
+sudo apt-get install fonts-unfonts-core
+```
 * How do I use Emoji font?
 
 ```bash
