@@ -9,6 +9,7 @@ tee -a ~/.config/lxsession/LXDE-pi/autostart << __EOF__
 __EOF__
 ```
 
+
 ## Setup packages on device
 * How do I use Emoji font?
 
