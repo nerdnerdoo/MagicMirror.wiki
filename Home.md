@@ -9,6 +9,7 @@
 ## Display / Monitor
 
 * 24" 4:3 모니터: 대략 22"x13" (558x330mm)
+  * 엠텍코리아 ViewSys VIEW247H (무결점/ 1920x1080 /PLS 광시야각/75hz/리모컨/vesa)
 * 22" 4:3 모니터: 대략 470x300mm
 * 태블릿
 * [랩탑 디스플레이를 라즈베리에서 사용하기](https://www.ebay.com/itm/M-NT68676-2A-LCD-Driver-HDMI-Kit-Turn-Laptop-Screen-into-Raspberry-Pi-Monitor-/121124750917)
